@@ -1,0 +1,7 @@
+1. To run a program first you need to build it. So run: go build PATH OF THE FILE YOU WANNT TO BUILD
+    The build command will generate Binary file ie. machine code which is directly executable.
+     Then to execute the code: ./path of the executable file genrated.
+
+    Above method is lengthy. So directly to run a go code execute: go run FILE_PATH (along with the file name)
+
+2. 
